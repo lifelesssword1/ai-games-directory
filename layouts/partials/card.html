@@ -1,0 +1,12 @@
+<article class="card">
+    <a href="{{ .RelPermalink }}">
+        {{ with .Params.cover }}<img alt="{{ $.Title }} cover" src="{{ . }}" loading="lazy" />{{ end }}
+        <h2>{{ .Title }}</h2>
+        <p class="muted">
+            {{ with .Params.platforms }}{{ delimit . ", " }}{{ end }}
+            {{ if and .Params.platforms .Params.genres }} • {{ end }}
+            {{ with .Params.genres }}{{ index . 0 }}{{ end }}
+        </p>
+        <p>{{ .Params.description }}</p>
+    </a>
+</article>

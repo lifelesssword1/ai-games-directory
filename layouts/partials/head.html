@@ -1,0 +1,18 @@
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>
+    {{ if .IsHome }}
+    {{ .Site.Title }} � {{ .Site.Params.siteDescription }}
+    {{ else }}
+    {{ .Title }} � {{ .Site.Title }}
+    {{ end }}
+</title>
+<meta name="description" content="{{ with .Params.description }}{{ . }}{{ else }}{{ .Site.Params.siteDescription }}{{ end }}" />
+<link rel="canonical" href="{{ .Permalink }}" />
+{{ with .Params.cover }}
+<meta property="og:image" content="{{ . }}" />
+{{ end }}
+<meta property="og:title" content="{{ .Title }}" />
+<meta property="og:description" content="{{ with .Params.description }}{{ . }}{{ else }}{{ .Site.Params.siteDescription }}{{ end }}" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />

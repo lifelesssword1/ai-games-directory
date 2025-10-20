@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {{ partial "head.html" . }}
+    <link rel="stylesheet" href="{{ relURL "/css/styles.css" }}" />
+</head>
+<body>
+    <header class="container">
+        <a class="brand" href="/">AI & Chat Games</a>
+        <nav>
+            <a href="/games/">All Games</a>
+            <a href="/genres/">Genres</a>
+            <a href="/platforms/">Platforms</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        {{ block "main" . }}{{ end }}
+    </main>
+
+    <footer class="container small">
+        © {{ now.Year }} — Curated directory. No sales yet.
+    </footer>
+</body>
+</html>

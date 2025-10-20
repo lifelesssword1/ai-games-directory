@@ -1,0 +1,9 @@
+{{ define "main" }}
+<h1>All Games</h1>
+<div class="grid">
+    {{ range .Paginator.Pages }}
+    {{ partial "card.html" . }}
+    {{ end }}
+</div>
+{{ template "_internal/pagination.html" . }}
+{{ end }}
