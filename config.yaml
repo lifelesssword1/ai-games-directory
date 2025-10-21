@@ -1,4 +1,4 @@
-﻿baseURL: "/"
+baseURL: "https://ai-games-directory.netlify.app/"
 languageCode: "en"
 title: "AI & Chat Games Directory"
 paginate: 24
