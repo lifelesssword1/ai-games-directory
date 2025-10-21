@@ -1,0 +1,8 @@
+﻿baseURL: "/"
+languageCode: "en"
+title: "AI & Chat Games Directory"
+paginate: 24
+enableRobotsTXT: true
+
+params:
+  siteDescription: "AI and chat games directory"
